@@ -162,7 +162,7 @@ Follow these steps to run the project locally.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/SameerBaral/Greencart-Grocery-Delivery-Website.git
+git clone https://github.com/Ashutosh-Dwivedi-23/grean-Cart/blob/main/README.md
 ```
 
 ### Step 2: Open the Project
